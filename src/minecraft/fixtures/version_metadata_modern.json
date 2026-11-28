@@ -1,0 +1,41 @@
+{
+  "id": "1.21.8",
+  "mainClass": "net.minecraft.client.main.Main",
+  "type": "release",
+  "releaseTime": "2025-07-17T12:00:00+00:00",
+  "time": "2026-11-27T12:09:12+02:00",
+  "assets": "fixture-assets",
+  "assetIndex": {
+    "id": "fixture-assets", "totalSize": 42,
+    "url": "https://piston-meta.mojang.com/v1/packages/1111111111111111111111111111111111111111/assets.json",
+    "sha1": "1111111111111111111111111111111111111111", "size": 21
+  },
+  "downloads": {
+    "client": { "url": "https://piston-data.mojang.com/v1/objects/2222222222222222222222222222222222222222/client.jar", "sha1": "2222222222222222222222222222222222222222", "size": 123 },
+    "server": { "url": "https://piston-data.mojang.com/v1/objects/3333333333333333333333333333333333333333/server.jar", "size": 456 },
+    "client_mappings": { "url": "https://piston-data.mojang.com/v1/objects/4444444444444444444444444444444444444444/client.txt" }
+  },
+  "libraries": [
+    {
+      "name": "org.example:fixture:1.0",
+      "downloads": {
+        "artifact": { "path": "org/example/fixture/1.0/fixture-1.0.jar", "url": "https://libraries.minecraft.net/org/example/fixture/1.0/fixture-1.0.jar", "sha1": "5555555555555555555555555555555555555555", "size": 5 },
+        "classifiers": { "natives-linux": { "url": "https://libraries.minecraft.net/org/example/fixture/1.0/fixture-1.0-natives-linux.jar", "size": 6 } }
+      },
+      "natives": { "linux": "natives-linux" }, "extract": { "exclude": ["META-INF/"] },
+      "rules": [{ "action": "allow", "os": { "name": "linux", "arch": "x86_64" } }]
+    }
+  ],
+  "javaVersion": { "component": "java-runtime-delta", "majorVersion": 21 },
+  "logging": { "client": {
+    "argument": "-Dlog4j.configurationFile=${path}", "type": "log4j2-xml",
+    "file": { "id": "client.xml", "url": "https://piston-data.mojang.com/v1/objects/6666666666666666666666666666666666666666/client.xml", "size": 10 }
+  } },
+  "arguments": {
+    "game": ["--username", "${auth_player_name}", { "rules": [{ "action": "allow", "features": { "is_demo_user": true } }], "value": "--demo" }],
+    "jvm": [{ "rules": [{ "action": "allow", "os": { "name": "windows", "version": "^10\\." } }], "value": ["-Dos.name=Windows 10", "-Dos.version=10.0"] }, "-cp", "${classpath}"]
+  },
+  "minimumLauncherVersion": 21,
+  "complianceLevel": 1,
+  "unknownFutureField": { "preservedInCache": true }
+}

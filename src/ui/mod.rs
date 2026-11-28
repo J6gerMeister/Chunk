@@ -1,0 +1,22 @@
+pub mod accounts;
+pub mod content_list;
+pub mod content_toolbar;
+pub mod files_browser;
+pub mod installation;
+pub mod instance_creation;
+pub mod instance_details;
+pub mod instance_editor;
+pub mod instance_settings;
+pub mod instances;
+pub mod java_memory;
+pub mod logs;
+pub mod sidebar;
+pub mod terminal_dock;
+pub mod theme;
+pub mod toolbar;
+pub mod version_selector;
+pub mod worlds;
+
+pub mod installation_progress;
+pub mod launch_controls;
+pub mod minecraft_logs;

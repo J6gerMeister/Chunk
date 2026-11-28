@@ -1,0 +1,9 @@
+{
+  "id": "a1.0.0", "mainClass": "net.minecraft.launchwrapper.Launch",
+  "type": "old_alpha", "releaseTime": "2010-06-30T12:00:00+00:00", "time": "2026-11-27T13:00:00Z",
+  "minecraftArguments": "${auth_player_name} ${auth_session}",
+  "libraries": [
+    { "name": "org.example:legacy:1.0", "url": "http://libraries.minecraft.net/", "clientreq": true, "serverreq": false },
+    { "name": "org.example:legacy-natives:1.0", "natives": { "windows": "natives-windows-${arch}" }, "extract": { "exclude": ["META-INF/"] } }
+  ]
+}
