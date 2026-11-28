@@ -1,1 +1,14 @@
-/target
+
+/target/
+/instances/
+/assets/
+/libraries/
+/versions/
+/java/
+/cache/
+
+.env
+.env.*
+!.env.example
+
+*.log
